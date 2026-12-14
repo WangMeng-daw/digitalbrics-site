@@ -1,0 +1,10 @@
+{
+  "name": "digitalbrics",
+  "installCommand": "",
+  "buildCommand": "",
+  "assets": {
+    "directory": "./public",
+    "htmlHandling": "autoTrailingSlash",
+    "notFoundStrategy": "404Page"
+  }
+}

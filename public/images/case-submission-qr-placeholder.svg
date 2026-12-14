@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160">
+  <title>Case submission QR placeholder — not an active QR code</title>
+  <rect width="160" height="160" fill="#fff"/>
+  <g fill="none" stroke="#8398ab" stroke-width="7">
+    <rect x="18" y="18" width="35" height="35" rx="2"/>
+    <rect x="107" y="18" width="35" height="35" rx="2"/>
+    <rect x="18" y="107" width="35" height="35" rx="2"/>
+  </g>
+  <g fill="#8398ab">
+    <path d="M28 28h15v15H28zM117 28h15v15h-15zM28 117h15v15H28z"/>
+    <path d="M68 15h9v18h-9zM85 24h9v9h-9zM68 42h18v9H68zM85 51h9v18h-9zM15 68h18v9H15zM42 68h9v18h-9zM24 85h9v9h-9zM60 85h9v9h-9zM68 107h9v9h-9zM68 125h9v18h-9zM85 116h9v18h-9zM94 134h18v9H94zM107 107h18v9h-18zM125 116h18v9h-18zM134 134h9v9h-9zM134 68h9v18h-9zM107 68h9v9h-9zM116 85h27v9h-27z"/>
+  </g>
+  <rect x="55" y="55" width="50" height="50" rx="8" fill="#fff"/>
+  <g fill="none" stroke="#8398ab" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="68" y="64" width="24" height="32" rx="3"/>
+    <path d="M75 72h10M75 80h10M75 88h6"/>
+  </g>
+</svg>
